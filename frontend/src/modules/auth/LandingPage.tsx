@@ -2,6 +2,7 @@ import { Link, Navigate } from 'react-router-dom';
 import { isInstalledApp } from '@/lib/installedApp';
 import {
   ArrowRight,
+  ArrowUpRight,
   BookOpenCheck,
   CheckCircle2,
   Github,
@@ -42,7 +43,7 @@ export function LandingPage() {
   return (
     <div className="min-h-dvh overflow-hidden bg-surface text-fg">
       <header className="relative z-20 border-b border-border/80 bg-surface/90 backdrop-blur-xl">
-        <div className="mx-auto flex min-h-18 max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+        <div className="mx-auto flex min-h-18 max-w-7xl flex-wrap items-center justify-between gap-x-3 gap-y-1 px-4 py-3 sm:px-6 lg:px-8">
           <Link to={routes.home} className="focus-ring flex items-center gap-3 rounded-xl" aria-label="XCalificator, inicio">
             <img src="/branding/logo-mark.webp" alt="" className="h-11 w-11 rounded-xl object-contain" />
             <div className="hidden sm:block">
@@ -50,7 +51,7 @@ export function LandingPage() {
               <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">Plataforma educativa abierta</p>
             </div>
           </Link>
-          <div className="flex items-center gap-2">
+          <div className="ml-auto flex items-center gap-2">
             <ThemeToggle />
             <Link to={routes.login} className="focus-ring inline-flex min-h-11 items-center rounded-xl border border-border px-3 text-xs font-bold transition hover:bg-surface-2 sm:px-4 sm:text-sm">
               Ingresar
@@ -59,6 +60,9 @@ export function LandingPage() {
               Crear cuenta <ArrowRight className="hidden h-4 w-4 sm:block" />
             </Link>
           </div>
+          <a href="#acerca-de" className="focus-ring inline-flex min-h-11 w-full items-center justify-center rounded-xl px-3 text-sm font-bold text-muted transition hover:bg-surface-2 hover:text-fg min-[400px]:w-auto">
+            Acerca de
+          </a>
         </div>
       </header>
 
@@ -149,6 +153,58 @@ export function LandingPage() {
                 </li>
               ))}
             </ol>
+          </div>
+        </section>
+
+        <section id="acerca-de" aria-labelledby="acerca-de-titulo" tabIndex={-1} className="mb-16 scroll-mt-6 border-y border-border bg-surface-2/65 py-16 sm:mb-20 sm:py-20">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <h2 id="acerca-de-titulo" className="font-display text-3xl font-black sm:text-4xl">Acerca de XCalificator</h2>
+            <p className="mt-4 max-w-3xl leading-7 text-muted">
+              XCalificator es un trabajo de grado en Ingeniería de Sistemas de UniPutumayo, vinculado al grupo de investigación VirtuaLab. La plataforma usa inteligencia artificial para apoyar la evaluación y la retroalimentación. El docente revisa las sugerencias y decide qué publicar.
+            </p>
+
+            <div className="mt-8 grid gap-4 md:grid-cols-2">
+              <article className="flex flex-col items-start rounded-3xl border border-border bg-surface p-5 shadow-sm sm:p-6">
+                <div className="flex h-28 w-full items-center justify-center rounded-2xl border border-border bg-white px-4 py-3">
+                  <img src="/branding/uniputumayo.png" alt="Logo de UniPutumayo" width={1024} height={299} loading="lazy" decoding="async" className="max-h-full max-w-64 w-full object-contain" />
+                </div>
+                <h3 className="mt-5 font-display text-xl font-extrabold">Institución Universitaria del Putumayo</h3>
+                <p className="mb-3 mt-2 text-sm leading-7 text-muted">
+                  Institución pública de educación superior con sede principal en Mocoa. Su labor de formación e investigación responde a las necesidades de la región andino-amazónica.
+                </p>
+                <a href="https://itp.edu.co/ITP2022/" className="focus-ring -ml-2 mt-auto inline-flex min-h-11 items-center gap-1.5 rounded-lg px-2 text-sm font-bold text-brand-700 hover:underline dark:text-brand-300">
+                  Sitio de UniPutumayo <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                </a>
+              </article>
+
+              <article className="flex flex-col items-start rounded-3xl border border-border bg-surface p-5 shadow-sm sm:p-6">
+                <div className="flex h-28 w-full items-center justify-center rounded-2xl border border-border bg-white px-4 py-3">
+                  <img src="/branding/virtualab.png" alt="Logo del Grupo de Investigación VirtuaLab" width={425} height={173} loading="lazy" decoding="async" className="max-h-full max-w-64 w-full object-contain" />
+                </div>
+                <h3 className="mt-5 font-display text-xl font-extrabold">Grupo de Investigación VirtuaLab</h3>
+                <p className="mb-3 mt-2 text-sm leading-7 text-muted">
+                  Grupo de UniPutumayo que desarrolla investigación aplicada en Ingeniería de Sistemas. Sus proyectos exploran el desarrollo de software y el análisis de datos para responder a necesidades del entorno, entre ellas las educativas.
+                </p>
+                <a href="https://virtualabitp.wordpress.com/" className="focus-ring -ml-2 mt-auto inline-flex min-h-11 items-center gap-1.5 rounded-lg px-2 text-sm font-bold text-brand-700 hover:underline dark:text-brand-300">
+                  Sitio de VirtuaLab <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                </a>
+              </article>
+            </div>
+
+            <div className="mt-4 rounded-3xl border border-border bg-surface p-5 shadow-sm sm:p-6">
+              <h3 className="font-display text-xl font-extrabold">Equipo del proyecto</h3>
+              <dl className="mt-4 grid gap-4 sm:grid-cols-2">
+                <div>
+                  <dt className="text-sm font-semibold text-muted">Autores</dt>
+                  <dd className="mt-1 font-semibold">Daniel Felipe Mora Rosas</dd>
+                  <dd className="mt-1 font-semibold">Samir Andrés Ardila</dd>
+                </div>
+                <div>
+                  <dt className="text-sm font-semibold text-muted">Asesor del trabajo de grado</dt>
+                  <dd className="mt-1 font-semibold">Jhoni Ricardo Cerón Chaves</dd>
+                </div>
+              </dl>
+            </div>
           </div>
         </section>
 
