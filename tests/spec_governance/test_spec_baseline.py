@@ -210,6 +210,7 @@ ALL_SPECS = {
     "216-pie-legal-ingreso",
     "217-editar-hojas-facil",
     "218-datos-personales-repo",
+    "220-auditoria-frontend",
 }
 OWNED_SPECS = {
     name
