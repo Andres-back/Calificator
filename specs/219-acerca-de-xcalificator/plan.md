@@ -11,7 +11,7 @@ Integrar el contexto académico como sección de la portada. El enlace del encab
 | Área | Implementación |
 | --- | --- |
 | Interfaz | React, TypeScript y clases de Tailwind existentes en la portada. |
-| Recursos | Dos PNG con dimensiones y texto alternativo, servidos por la misma aplicación y cargados al acercarse a la sección. |
+| Recursos | Dos PNG con dimensiones y texto alternativo. Vite incorpora el hash del contenido en sus URLs para evitar que el navegador o el CDN reutilicen una respuesta anterior. |
 | Persistencia | Contenido estático del frontend. |
 | Pruebas | Prueba de regresión en Vitest, compilación, lint de los archivos afectados y navegación en navegador. |
 | Plataforma | Portada pública en navegador. La entrada de la aplicación instalada conserva su redirección a `/app`. |
@@ -26,7 +26,7 @@ Integrar el contexto académico como sección de la portada. El enlace del encab
 ## Estructura del proyecto
 
 - `frontend/src/modules/auth/LandingPage.tsx` contiene el enlace y la sección.
-- `frontend/public/branding/` contiene los dos logos.
+- `frontend/src/assets/branding/` contiene los dos logos.
 - `frontend/src/modules/auth/LandingPage.test.tsx` verifica el destino, los logos y los créditos.
 - `specs/README.md` y `tests/spec_governance/test_spec_baseline.py` incorporan la especificación al índice y a la línea base.
 

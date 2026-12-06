@@ -13,6 +13,8 @@ import { ThemeToggle } from '@/components/ui';
 import { routes } from '@/config/routes';
 import { LegalFooter } from '@/components/legal/LegalFooter';
 import { HomeScreenShortcut } from '@/components/install/HomeScreenShortcut';
+import uniputumayoLogo from '@/assets/branding/uniputumayo.png';
+import virtualabLogo from '@/assets/branding/virtualab.png';
 
 const benefits = [
   {
@@ -166,7 +168,7 @@ export function LandingPage() {
             <div className="mt-8 grid gap-4 md:grid-cols-2">
               <article className="flex flex-col items-start rounded-3xl border border-border bg-surface p-5 shadow-sm sm:p-6">
                 <div className="flex h-28 w-full items-center justify-center rounded-2xl border border-border bg-white px-4 py-3">
-                  <img src="/branding/uniputumayo.png" alt="Logo de UniPutumayo" width={1024} height={299} loading="lazy" decoding="async" className="max-h-full max-w-64 w-full object-contain" />
+                  <img src={uniputumayoLogo} alt="Logo de UniPutumayo" width={1024} height={299} loading="lazy" decoding="async" className="max-h-full max-w-64 w-full object-contain" />
                 </div>
                 <h3 className="mt-5 font-display text-xl font-extrabold">Institución Universitaria del Putumayo</h3>
                 <p className="mb-3 mt-2 text-sm leading-7 text-muted">
@@ -179,7 +181,7 @@ export function LandingPage() {
 
               <article className="flex flex-col items-start rounded-3xl border border-border bg-surface p-5 shadow-sm sm:p-6">
                 <div className="flex h-28 w-full items-center justify-center rounded-2xl border border-border bg-white px-4 py-3">
-                  <img src="/branding/virtualab.png" alt="Logo del Grupo de Investigación VirtuaLab" width={425} height={173} loading="lazy" decoding="async" className="max-h-full max-w-64 w-full object-contain" />
+                  <img src={virtualabLogo} alt="Logo del Grupo de Investigación VirtuaLab" width={425} height={173} loading="lazy" decoding="async" className="max-h-full max-w-64 w-full object-contain" />
                 </div>
                 <h3 className="mt-5 font-display text-xl font-extrabold">Grupo de Investigación VirtuaLab</h3>
                 <p className="mb-3 mt-2 text-sm leading-7 text-muted">

@@ -1,6 +1,8 @@
 import { render, screen } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import uniputumayoLogo from '@/assets/branding/uniputumayo.png';
+import virtualabLogo from '@/assets/branding/virtualab.png';
 import { LandingPage } from './LandingPage';
 
 afterEach(() => vi.unstubAllGlobals());
@@ -32,8 +34,8 @@ describe('LandingPage', () => {
 
     const section = screen.getByRole('region', { name: 'Acerca de XCalificator' });
     expect(screen.getByRole('link', { name: 'Acerca de' })).toHaveAttribute('href', `#${section.id}`);
-    expect(screen.getByRole('img', { name: 'Logo de UniPutumayo' })).toHaveAttribute('src', '/branding/uniputumayo.png');
-    expect(screen.getByRole('img', { name: 'Logo del Grupo de Investigación VirtuaLab' })).toHaveAttribute('src', '/branding/virtualab.png');
+    expect(screen.getByRole('img', { name: 'Logo de UniPutumayo' })).toHaveAttribute('src', uniputumayoLogo);
+    expect(screen.getByRole('img', { name: 'Logo del Grupo de Investigación VirtuaLab' })).toHaveAttribute('src', virtualabLogo);
     expect(section).toHaveTextContent('Daniel Felipe Mora Rosas');
     expect(section).toHaveTextContent('Samir Andrés Ardila');
     expect(section).toHaveTextContent('Asesor del trabajo de grado');
